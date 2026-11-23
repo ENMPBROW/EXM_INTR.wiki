@@ -1,3 +1,10 @@
+- Docente: Ing. Jonathan Nivicela 
+- Autor: Esteban Patricio Nievecela Morocho
+- Usuario: ENMPBROW
+- Materia: Sistemas Operativos I 
+- Fecha: 22/11/2026
+
+
 # Identificación del Nodo y Conectividad
 
 **1. Verificar identidad, hostname e IP:**
