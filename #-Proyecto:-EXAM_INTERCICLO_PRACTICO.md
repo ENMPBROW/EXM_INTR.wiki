@@ -1,2 +1,0 @@
-# Proyecto: EXAM_INTERCICLO_PRACTICO
-
