@@ -1,4 +1,4 @@
-- Docente: Ing. Jonathan Nivicela 
+- Docente: Ing. Jonnathan Nivicela 
 - Autor: Esteban Patricio Nievecela Morocho
 - Usuario: ENMPBROW
 - Materia: Sistemas Operativos I 
