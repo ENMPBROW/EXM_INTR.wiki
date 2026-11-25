@@ -1,5 +1,5 @@
-**Docente:** Ing. Jonathan Nivicela 
+**Docente:** Ing. Jonnathan Nivicela 
 **Autor:** Esteban Patricio Nievecela Morocho  
 **Usuario:** ENMPBROW  
-**Materia / Curso:** Sistemas Operativos I
+**Materia:** Sistemas Operativos I
 **Fecha:** 22/11/2026
